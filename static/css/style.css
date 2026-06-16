@@ -655,6 +655,34 @@ body {
     box-shadow: 0 4px 12px rgba(29, 155, 240, 0.2);
 }
 
+/* Copy Button on Note Cards */
+.btn-copy-sm {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    padding: 0.5rem 1rem;
+    border-radius: var(--border-radius-sm);
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition-all);
+}
+
+.btn-copy-sm:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: var(--text-secondary);
+    transform: scale(1.03);
+}
+
+.btn-copy-sm.copied {
+    background-color: var(--color-feature-bg);
+    border-color: var(--color-feature-border);
+    color: var(--color-feature-text);
+}
+
 /* Tweet Composer Modal Dialog overlay */
 .modal-overlay {
     position: fixed;
