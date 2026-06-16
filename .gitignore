@@ -1,0 +1,30 @@
+# Python GitIgnore
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.pyo
+*.db
+*.log
+
+# Environments
+.env
+.flaskenv
+venv/
+ENV/
+env/
+active_env/
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Files
+Thumbs.db
+desktop.ini
+.DS_Store
